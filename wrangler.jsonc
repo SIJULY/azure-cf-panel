@@ -1,0 +1,29 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "azure-cf-panel",
+    "main": "src/index.ts",
+    "compatibility_date": "2026-03-01",
+    "assets": {
+       "binding": "ASSETS",
+       "directory": "./public"
+    },
+    "observability": {
+       "enabled": true
+    },
+    "compatibility_flags": [
+       "nodejs_compat"
+    ],
+    "kv_namespaces": [
+       {
+          "binding": "AZURE_ACCOUNTS",
+          "id": ""
+       }
+    ],
+    "d1_databases": [
+       {
+          "binding": "azure_tasks",
+          "database_name": "azure-tasks",
+          "database_id": ""
+       }
+    ]
+}
